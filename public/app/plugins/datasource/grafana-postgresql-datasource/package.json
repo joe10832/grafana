@@ -10,7 +10,7 @@
     "@grafana/runtime": "12.3.0-pre",
     "@grafana/sql": "12.3.0-pre",
     "@grafana/ui": "12.3.0-pre",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "react": "18.3.1",
     "rxjs": "7.8.2",
     "tslib": "2.8.1"
@@ -28,7 +28,7 @@
     "jest": "29.7.0",
     "ts-node": "10.9.2",
     "typescript": "5.9.2",
-    "webpack": "5.101.0"
+    "webpack": "5.104.1"
   },
   "peerDependencies": {
     "@grafana/runtime": "*"
